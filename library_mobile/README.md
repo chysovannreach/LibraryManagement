@@ -1,20 +1,17 @@
 # library_mobile
 
-Flutter starter app for the bilingual Khmer-English Library Management System.
+A new Flutter project.
 
-## Requirements
-- Flutter stable SDK
-- Android Studio / Android SDK or another supported Flutter target
-- VS Code or IntelliJ IDEA
+## Getting Started
 
-## Run
-1. Open this folder in VS Code.
-2. Run `flutter pub get` in the terminal.
-3. Run `flutter doctor` if device/tooling is not ready.
-4. Start an Android emulator or connect an Android phone.
-5. Run `flutter run`.
+This project is a starting point for a Flutter application.
 
-## Notes
-- The current screen is a bilingual starter scaffold.
-- The backend API base URL should be configured when the backend endpoints are implemented.
-- For an Android emulator, the usual host address for a local computer is `10.0.2.2`; for a physical phone, use the computer's LAN IP address.
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.

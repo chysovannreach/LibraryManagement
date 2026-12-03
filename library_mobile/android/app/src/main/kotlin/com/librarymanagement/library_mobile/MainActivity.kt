@@ -1,4 +1,4 @@
-package com.example.library_mobile
+package com.librarymanagement.library_mobile
 
 import io.flutter.embedding.android.FlutterActivity
 

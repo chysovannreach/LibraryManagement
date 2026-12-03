@@ -1,6 +1,4 @@
 /target/
-/.idea/
-/.vscode/
+.idea/
 *.iml
 .env
-application-local.properties
